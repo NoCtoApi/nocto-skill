@@ -158,6 +158,8 @@ curl --location 'https://run.noctoapi.com/v1/videos/task_xxx/content' \
   --output result.mp4
 ```
 
+Result files are guaranteed to stay available for 72 hours from task completion; after that they may be deleted, so download and store them promptly.
+
 Video tasks are pre-charged on submit and automatically refunded if the task fails.
 
 ## Balance
