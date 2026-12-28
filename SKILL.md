@@ -5,7 +5,7 @@ Use this skill when the user wants to call a Nocto capability, inspect remaining
 ## Credentials
 
 - `NOCTO_API_KEY`: Nocto API key. Send it as `Authorization: Bearer $NOCTO_API_KEY`.
-- `NOCTO_BASE_URL`: Gateway origin, for example `https://yourdomain.com`.
+- `NOCTO_BASE_URL`: Gateway origin, for example `https://run.noctoapi.com`.
 
 Never print the full API key in logs or chat.
 
@@ -55,7 +55,7 @@ Endpoint: `$NOCTO_BASE_URL/mcp`
 {
   "mcpServers": {
     "nocto": {
-      "url": "https://yourdomain.com/mcp",
+      "url": "https://run.noctoapi.com/mcp",
       "headers": {
         "Authorization": "Bearer YOUR_API_KEY"
       }
